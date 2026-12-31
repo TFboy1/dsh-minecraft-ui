@@ -45,6 +45,22 @@
     "access": "public"
   },
   "dsh": {
+    "dataDirsVersion": 2,
+    "dataDirs": [
+      {
+        "id": "dshcraft-data",
+        "root": "dshHome",
+        "path": "dshcraft",
+        "role": "config",
+        "label": {
+          "zh": "DSHcraft 持久化状态",
+          "en": "DSHcraft state"
+        },
+        "exclude": [
+          "community-cache.json"
+        ]
+      }
+    ],
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
